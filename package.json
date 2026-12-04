@@ -1,0 +1,13 @@
+{
+  "name": "recon",
+  "private": true,
+  "description": "Recon: Northwind's guardrail layer between people and their AI tools",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix ui install && npm --prefix ui run build",
+    "test": "npm --prefix server test",
+    "demo": "npm --prefix server run demo",
+    "api": "npm --prefix server run api",
+    "mcp": "npm --prefix server run mcp",
+    "ui:dev": "npm --prefix ui run dev"
+  }
+}
