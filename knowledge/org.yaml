@@ -1,0 +1,47 @@
+# Northwind org data. In a real deployment this comes from HRIS / PagerDuty / Slack,
+# not a file. Kept as a file here so the demo is self-contained.
+company: Northwind
+timezone: Europe/London
+
+people:
+  - handle: maya
+    name: Maya Chen
+    role: Backend engineer
+    team: billing
+    joined: 2026-11-20
+    slack: "@maya"
+  - handle: priya
+    name: Priya Nair
+    role: Senior engineer
+    team: platform
+    joined: 2024-03-04
+    slack: "@priya"
+  - handle: tom
+    name: Tom Okafor
+    role: Platform lead
+    team: platform
+    joined: 2023-06-12
+    slack: "@tom"
+  - handle: arjun
+    name: Arjun Mehta
+    role: CTO
+    team: leadership
+    joined: 2022-01-10
+    slack: "@arjun"
+  - handle: lena
+    name: Lena Fischer
+    role: Billing team lead
+    team: billing
+    joined: 2023-09-01
+    slack: "@lena"
+
+# Primary on-call. Weeks start Monday 09:00 London time.
+oncall:
+  - week_of: 2026-11-23
+    primary: tom
+  - week_of: 2026-11-30
+    primary: priya
+  - week_of: 2026-12-07
+    primary: tom
+  - week_of: 2026-12-14
+    primary: priya
