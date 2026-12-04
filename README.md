@@ -227,6 +227,14 @@ The useful part is `structuredContent` (verdict, rules fired, required checks), 
 
 ---
 
+## Learnings
+
+- A prompt can only ask an LLM to follow a rule. Real control comes from checking before and after the model call, so the rules live in code, not just in the prompt.
+- Rules work best when they sit in the same page as their reasoning, so Recon can explain why, not just say no.
+- Asking the person a question (Is billing affected? Who is on call?) helps them think better than handing over a corrected answer.
+- Scripted LLM mode made the Maya demo reproducible and testable without an API key.
+- Keeping the scope to one layer done well was better than three done thinly.
+
 ## What I'd do next
 
 1. **Same rules in CI.** The strongest guardrail for Maya's case is a GitHub check that reads the *same* frontmatter rules: a Friday merge to `billing` with no on-call sign-off fails the check. Recon then explains *why* the check is red, instead of being the only line of defence. (This is the thing I think the brief hasn't considered: Recon shouldn't be the only place a rule lives at runtime, or people who skip the AI skip the rule.)
